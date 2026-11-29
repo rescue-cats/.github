@@ -13,7 +13,7 @@ Minimalist, single-binary Linux security tools written in Rust. Built to replace
 
 | Tool | Replaces | Status | Description |
 | :--- | :--- | :--- | :--- |
-| **`spritz`** | Fail2Ban | In development | Fast, `nftables`-native intrusion prevention daemon with structured log ingestion and atomic set updates. |
+| **[`spritz`](https://github.com/rescue-cats/spritz)** | Fail2Ban | In development | Fast, `nftables`-native intrusion prevention daemon with structured log ingestion and atomic set updates. |
 
 ## Releases & Security
 
